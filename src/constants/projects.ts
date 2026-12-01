@@ -96,4 +96,41 @@ export const projects: Project[] = [
       },
     ],
   },
+  {
+    title: "MessMaster",
+    category: "Mobile + Backend",
+    role: "Bilimbi Studio",
+    summary:
+      "An Android app for running a shared mess: the meals each member eats, the bazar and utility costs, notices and the monthly meal rate. A Kotlin app talks to a NestJS and PostgreSQL API.",
+    highlights: [
+      "Create a mess and become its manager, or join one with its name and password or an invite from the manager",
+      "Managers record daily meals, bazar expenses and utility costs; members see their own meals and bills",
+      "Meal rate worked out each month as total expense over total meals, counted in Bangladesh time",
+      "Notices for manager announcements and shopping requests from any member",
+      "Manager tools to remove members, hand over ownership, change the mess password and view a monthly sheet",
+      "Short-lived access tokens with hashed refresh tokens in cookies, role guards and per-client rate limits",
+      "TypeORM migrations for the PostgreSQL schema",
+      "Android client in Kotlin and XML using MVVM, Retrofit and coroutines",
+    ],
+    tags: [
+      "Kotlin",
+      "Android",
+      "Retrofit",
+      "NestJS",
+      "TypeScript",
+      "PostgreSQL",
+      "TypeORM",
+      "JWT",
+    ],
+    links: [
+      {
+        label: "GitHub (App)",
+        href: "https://github.com/AlAminNahid/MessMasterApp",
+      },
+      {
+        label: "GitHub (API)",
+        href: "https://github.com/AlAminNahid/MessMasterApp_Backend",
+      },
+    ],
+  },
 ];

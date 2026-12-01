@@ -10,5 +10,5 @@ export const education: Education = {
   degree: "B.Sc. in Computer Science and Engineering",
   school: "American International University-Bangladesh (AIUB)",
   period: "September 2022 – October 2026",
-  grade: "CGPA 3.65 / 4.00",
+  grade: "CGPA 3.66 / 4.00",
 };

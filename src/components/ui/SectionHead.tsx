@@ -1,21 +1,49 @@
 import { Reveal } from "@/components/ui/Reveal";
+import { cn } from "@/lib/utils";
 
 type SectionHeadProps = {
+  id: string;
   label: string;
   title: string;
-  id: string;
+  aside?: string;
+  onBand?: boolean;
 };
 
-export default function SectionHead({ label, title, id }: SectionHeadProps) {
+export default function SectionHead({
+  id,
+  label,
+  title,
+  aside,
+  onBand = false,
+}: SectionHeadProps) {
   return (
-    <Reveal className="mb-10 grid gap-3.5 lg:mb-[72px] lg:grid-cols-12 lg:gap-x-6">
-      <p className="label lg:col-span-3 lg:pt-[0.6em]">{label}</p>
-      <h2
-        id={id}
-        className="max-w-[22ch] text-[clamp(1.75rem,3.4vw,2.5rem)] leading-[1.12] font-medium tracking-[-0.028em] text-balance text-fg lg:col-span-9"
-      >
-        {title}
-      </h2>
+    <Reveal className="mb-[clamp(32px,5vw,56px)] flex flex-wrap items-end justify-between gap-5">
+      <div>
+        <p
+          className={cn(
+            "mb-3.5 text-[15px] font-semibold",
+            onBand ? "text-band-accent" : "text-accent",
+          )}
+        >
+          {label}
+        </p>
+        <h2
+          id={id}
+          className="text-[clamp(2.25rem,5.2vw,4.25rem)] leading-[1.05] font-extrabold tracking-[-0.045em] text-balance"
+        >
+          {title}
+        </h2>
+      </div>
+      {aside && (
+        <p
+          className={cn(
+            "m-0 max-w-[44ch]",
+            onBand ? "text-band-muted" : "text-fg-muted",
+          )}
+        >
+          {aside}
+        </p>
+      )}
     </Reveal>
   );
 }

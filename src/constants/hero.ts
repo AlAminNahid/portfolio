@@ -1,20 +1,15 @@
 import { type CtaLink } from "@/types";
 
 export const hero = {
-  role: "Software Engineer | Full-Stack Development & Applied AI",
+  status: "Software Engineer at Kolpo LTD",
   location: "Dhaka, Bangladesh",
-  name: "Al Amin Hossain Nahid",
-  headline: "builds full-stack products and",
-  rotatingWords: [
-    "AI-powered apps.",
-    "agentic AI features.",
-    "knowledge retrieval.",
-  ],
+  nameLines: ["Al Amin", "Hossain Nahid"],
   intro:
-    "I'm an early-career software engineer at Kolpo LTD. I work on frontend features, backend APIs and AI workflows such as agentic chat, tool calling and knowledge retrieval.",
+    "I build full-stack products and AI features: agentic chat, tool calling and knowledge retrieval.",
+  introHighlights: ["full-stack products", "AI features"],
 } as const;
 
 export const ctaLinks: CtaLink[] = [
-  { label: "View projects", href: "#projects", variant: "primary" },
+  { label: "See my projects", href: "#projects", variant: "primary" },
   { label: "Get in touch", href: "#contact", variant: "secondary" },
 ];

@@ -1,5 +1,6 @@
 import Header from "@/components/features/header";
 import About from "@/components/features/about";
+import Skills from "@/components/features/skills";
 import Experience from "@/components/features/experience";
 import Works from "@/components/features/works";
 import Research from "@/components/features/research";
@@ -16,6 +17,7 @@ export default function Home() {
       <main>
         <Header />
         <About />
+        <Skills />
         <Experience />
         <Works />
         <Research />

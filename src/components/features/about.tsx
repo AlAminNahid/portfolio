@@ -1,62 +1,64 @@
-import { aboutParagraphs, education } from "@/constants/about";
-import { skillGroups } from "@/constants/skills";
-import SkillPills from "@/components/ui/SkillPills";
-import Section from "@/components/ui/Section";
-import SectionHead from "@/components/ui/SectionHead";
+import {
+  aboutGreeting,
+  aboutParagraphs,
+  aboutStatement,
+  education,
+} from "@/constants/about";
+import Container from "@/components/ui/Container";
 import { Reveal } from "@/components/ui/Reveal";
 
 export default function About() {
   return (
-    <Section id="about" labelledBy="about-heading">
-      <SectionHead
-        id="about-heading"
-        label="About"
-        title="Early in my career, working across frontend, backend and AI."
-      />
+    <section
+      id="about"
+      aria-labelledby="about-heading"
+      className="scroll-mt-16 py-[clamp(64px,10vw,128px)]"
+    >
+      <Container className="grid items-start gap-[clamp(32px,6vw,96px)] lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)]">
+        <Reveal>
+          <p className="mb-3.5 text-[15px] font-semibold text-accent">About</p>
+          <h2
+            id="about-heading"
+            className="text-[clamp(2.25rem,5.2vw,4.25rem)] leading-[1.05] font-extrabold tracking-[-0.045em]"
+          >
+            {aboutGreeting}
+          </h2>
+          <p className="mt-[18px] text-[clamp(1.75rem,3.4vw,2.75rem)] leading-[1.15] font-bold tracking-[-0.035em] text-balance">
+            {aboutStatement.before}
+            <em className="text-accent not-italic">
+              {aboutStatement.emphasis}
+            </em>
+            {aboutStatement.after}
+          </p>
+        </Reveal>
 
-      <div className="grid gap-14 lg:grid-cols-12 lg:gap-x-6">
-        <Reveal className="grid gap-5 text-[clamp(1.05rem,1.6vw,1.25rem)] leading-relaxed tracking-[-0.008em] text-pretty lg:col-span-8 lg:col-start-4">
-          {aboutParagraphs.map((text, i) => (
-            <p key={text} className={i > 0 ? "text-fg-muted" : undefined}>
+        <Reveal delay={0.1}>
+          {aboutParagraphs.map((text) => (
+            <p
+              key={text}
+              className="mb-3.5 text-[17px] leading-relaxed text-pretty text-fg-secondary"
+            >
               {text}
             </p>
           ))}
-        </Reveal>
 
-        <Reveal className="lg:col-span-12">
-          <p className="label mb-5 text-fg">Skills</p>
-          <div className="border-t border-border">
-            {skillGroups.map(({ label, skills }, i) => (
-              <section
-                key={label}
-                aria-label={label}
-                className="grid gap-3.5 border-b border-border py-5 lg:grid-cols-12 lg:gap-x-6 lg:py-6"
-              >
-                <h3 className="flex items-baseline gap-3 text-[1.05rem] font-medium tracking-[-0.015em] lg:col-span-3 lg:pt-1">
-                  <span
-                    aria-hidden="true"
-                    className="font-mono text-[12.5px] font-normal tracking-normal text-fg-muted tabular-nums"
-                  >
-                    {String(i + 1).padStart(2, "0")}
-                  </span>
-                  {label}
-                </h3>
-                <SkillPills items={skills} className="lg:col-span-9" />
-              </section>
-            ))}
+          <div className="mt-[22px] flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-border bg-panel px-[18px] py-4 text-[15px]">
+            <div>
+              <p className="font-semibold">{education.degree}</p>
+              <p className="text-fg-muted">{education.school}</p>
+              <p className="text-sm whitespace-nowrap text-fg-muted">
+                {education.period}
+              </p>
+            </div>
+            <p className="whitespace-nowrap">
+              <b className="text-[28px] font-extrabold tracking-[-0.04em] text-accent">
+                {education.grade}
+              </b>
+              <span className="text-fg-muted"> {education.scale}</span>
+            </p>
           </div>
         </Reveal>
-
-        <Reveal className="grid gap-1.5 rounded border border-border bg-surface px-6 py-[22px] lg:col-span-12">
-          <p className="label">Education</p>
-          <p className="text-[1.05rem] font-medium tracking-[-0.015em]">
-            {education.degree}
-          </p>
-          <p className="text-[14.5px] text-fg-muted">
-            {education.school} · {education.period} · {education.grade}
-          </p>
-        </Reveal>
-      </div>
-    </Section>
+      </Container>
+    </section>
   );
 }

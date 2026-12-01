@@ -2,51 +2,38 @@ import { type SkillGroup } from "@/types";
 
 export const skillGroups: SkillGroup[] = [
   {
-    label: "Languages",
-    skills: [
-      "TypeScript",
-      "JavaScript",
-      "Python",
-      "C/C++",
-      "Java",
-      "C#",
-      "Kotlin",
-      "PHP",
-    ],
-  },
-  {
-    label: "AI Engineering",
+    label: "AI engineering",
     skills: [
       "Pydantic AI",
-      "Agent orchestration",
       "Tool calling",
       "Knowledge retrieval",
       "RAG",
-      "SandBox",
+      "Agent orchestration",
       "Agentic workflows",
       "LLM integration",
       "Structured extraction",
       "SSE streaming",
       "Multimodal AI",
+      "Sandboxed execution",
     ],
   },
   {
-    label: "Backend Development",
+    label: "Backend",
     skills: [
       "FastAPI",
       "NestJS",
       "Pydantic",
       "SQLAlchemy",
       "Prisma",
+      "TypeORM",
       "Alembic",
       "Clerk",
       "JWT",
-      "TypeORM",
       "ASP.NET Core",
     ],
   },
   {
-    label: "Frontend Development",
+    label: "Frontend",
     skills: [
       "React",
       "Next.js",
@@ -58,11 +45,24 @@ export const skillGroups: SkillGroup[] = [
     ],
   },
   {
-    label: "Databases and Storage",
+    label: "Languages",
+    skills: [
+      "TypeScript",
+      "Python",
+      "JavaScript",
+      "Kotlin",
+      "Java",
+      "C/C++",
+      "C#",
+      "PHP",
+    ],
+  },
+  {
+    label: "Databases and storage",
     skills: ["PostgreSQL", "Cloudflare R2", "MySQL", "MongoDB", "Firebase"],
   },
   {
-    label: "Infrastructure and Tools",
+    label: "Infrastructure and tools",
     skills: [
       "Google Cloud Run",
       "Docker",

@@ -62,15 +62,27 @@ export const projects: Project[] = [
     title: "AI Chat",
     category: "AI + Full-stack",
     summary:
-      "A multi-conversation AI chat application with persistent history, using Google Gemini through server-side API routes with streamed responses.",
+      "Nova, a multi-conversation AI chat app. It talks to Google Gemini from the server, saves every conversation in PostgreSQL, and lets you pick up any chat where you left off.",
     highlights: [
-      "Gemini integrated server-side with streamed responses",
-      "Conversations saved with Prisma and PostgreSQL on Neon",
-      "Sidebar history to resume or delete any conversation",
-      "REST endpoints for chat completion and conversation management",
-      "Reusable React components with the Next.js App Router",
+      "Gemini is called only from a server-side API route, so the API key never reaches the browser",
+      "Every conversation is saved in PostgreSQL on Neon through Prisma, with its messages kept as one JSON list",
+      "New chats are titled from the first message; the sidebar reopens or deletes any past conversation",
+      "Replies render through a Markdown renderer written from scratch, with code blocks you can copy in one click",
+      "A system prompt keeps answers concise and asks for missing facts instead of inventing them",
+      "Request bodies are validated before anything reaches Gemini or the database",
+      "Starter suggestions, a typing indicator, and Enter to send with Shift + Enter for a new line",
+      "Works on phones with a slide-out sidebar, and follows the system's light or dark setting",
     ],
-    tags: ["Next.js", "Gemini API", "Prisma", "PostgreSQL", "Tailwind CSS"],
+    tags: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Gemini API",
+      "Prisma",
+      "PostgreSQL",
+      "Neon",
+      "Tailwind CSS",
+    ],
     links: [
       { label: "Live site", href: "https://ai-nova-chat.vercel.app/" },
       { label: "GitHub", href: "https://github.com/AlAminNahid/ai-chat" },
@@ -79,6 +91,7 @@ export const projects: Project[] = [
   {
     title: "Bilimbi Studio",
     category: "Marketing website",
+    featured: false,
     summary:
       "A marketing website for a small software studio in Dhaka, built with Next.js and deployed on Vercel.",
     highlights: [

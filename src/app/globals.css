@@ -36,6 +36,20 @@
   --accent-foreground: #ffffff;
   --accent-soft: #e9ecf7;
 
+  /* Cards, and the projects band (a tinted strip that follows the theme) */
+  --panel: #ffffff;
+  --band: #efefe9;
+  --band-panel: #ffffff;
+  --band-fg: #191919;
+  --band-muted: #6e6e69;
+  --band-line: #dcdcd5;
+  --band-accent: #2d4daf;
+  --band-soft: #3f3f3b;
+  --band-dim: #a3a39c;
+  --band-line-strong: #cfcfc8;
+  --band-tag: #e9ecf7;
+  --band-tag-fg: #2d4daf;
+
   /* Status */
   --success: #047857;
   --success-solid: #10b981;
@@ -90,6 +104,19 @@
   --accent-foreground: #121211;
   --accent-soft: #1e2336;
 
+  --panel: #1a1a18;
+  --band: #1b1b19;
+  --band-panel: #232321;
+  --band-fg: #ecece7;
+  --band-muted: #9a9a93;
+  --band-line: #2e2e2b;
+  --band-accent: #8fa4ec;
+  --band-soft: #c9c9c2;
+  --band-dim: #6f6f6a;
+  --band-line-strong: #3d3d39;
+  --band-tag: #25304f;
+  --band-tag-fg: #aebdf2;
+
   --success: #34d399;
   --success-solid: #10b981;
   --success-surface: #052e22;
@@ -120,6 +147,19 @@
   --color-accent: var(--accent);
   --color-accent-strong: var(--accent-strong);
   --color-accent-soft: var(--accent-soft);
+
+  --color-panel: var(--panel);
+  --color-band: var(--band);
+  --color-band-panel: var(--band-panel);
+  --color-band-fg: var(--band-fg);
+  --color-band-muted: var(--band-muted);
+  --color-band-line: var(--band-line);
+  --color-band-accent: var(--band-accent);
+  --color-band-soft: var(--band-soft);
+  --color-band-dim: var(--band-dim);
+  --color-band-line-strong: var(--band-line-strong);
+  --color-band-tag: var(--band-tag);
+  --color-band-tag-fg: var(--band-tag-fg);
 
   --color-success: var(--success);
   --color-success-solid: var(--success-solid);

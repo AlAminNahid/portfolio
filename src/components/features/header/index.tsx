@@ -1,9 +1,22 @@
+import { Fragment } from "react";
 import { ctaLinks, hero } from "@/constants/hero";
-import { RESUME_PATH } from "@/constants/site";
 import Container from "@/components/ui/Container";
-import ArrowLink from "@/components/ui/ArrowLink";
 import { Reveal } from "@/components/ui/Reveal";
-import RotatingWord from "@/components/features/header/RotatingWord";
+
+function highlight(text: string, phrases: readonly string[]) {
+  if (phrases.length === 0) return text;
+  const escaped = phrases.map((p) => p.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+  const parts = text.split(new RegExp(`(${escaped.join("|")})`));
+  return parts.map((part, i) =>
+    phrases.includes(part) ? (
+      <b key={i} className="font-semibold text-fg">
+        {part}
+      </b>
+    ) : (
+      <Fragment key={i}>{part}</Fragment>
+    ),
+  );
+}
 
 export default function Header() {
   const [primary, secondary] = ctaLinks;
@@ -11,62 +24,52 @@ export default function Header() {
   return (
     <section
       aria-labelledby="hero-heading"
-      className="pt-[clamp(56px,9vw,120px)] pb-[clamp(56px,8vw,96px)]"
+      className="pt-[clamp(48px,8vw,104px)]"
     >
       <Container>
-        <div className="grid lg:grid-cols-12 lg:gap-x-6">
-          <Reveal className="mb-[clamp(28px,4vw,48px)] lg:col-span-12">
-            <p className="label flex flex-wrap gap-x-[18px] gap-y-1.5">
-              <span>
-                <span
-                  aria-hidden="true"
-                  className="mr-2.5 inline-block h-1.5 w-1.5 rounded-full bg-accent align-[1px]"
-                />
-                {hero.role}
-              </span>
-              <span>{hero.location}</span>
-            </p>
-          </Reveal>
-
-          <Reveal delay={0.08} className="lg:col-span-11">
-            <h1
-              id="hero-heading"
-              className="text-[clamp(2.5rem,7.2vw,5.6rem)] leading-[1.02] font-medium tracking-[-0.045em] text-balance text-fg"
-            >
-              {hero.name} {hero.headline}{" "}
-              <RotatingWord words={hero.rotatingWords} />
-            </h1>
-          </Reveal>
-
-          <Reveal
-            delay={0.18}
-            className="mt-[clamp(32px,5vw,56px)] lg:col-span-8 lg:col-start-5"
+        <Reveal>
+          <p className="flex items-baseline gap-2.5 font-medium text-fg-secondary">
+            <span
+              aria-hidden="true"
+              className="h-[9px] w-[9px] flex-none -translate-y-px rounded-full bg-success shadow-[0_0_0_4px] shadow-success/20"
+            />
+            <span>
+              {hero.status} · {hero.location}
+            </span>
+          </p>
+          <h1
+            id="hero-heading"
+            className="mt-[22px] text-[clamp(3.25rem,10.5vw,9.25rem)] leading-[0.9] font-extrabold tracking-[-0.055em] text-fg"
           >
-            <p className="max-w-[56ch] text-[clamp(1.02rem,1.5vw,1.2rem)] leading-relaxed text-pretty text-fg-muted">
-              {hero.intro}
-            </p>
-            <div className="mt-8 flex flex-wrap items-center gap-x-7 gap-y-3">
-              <a
-                href={primary.href}
-                className="group inline-flex min-h-12 items-center gap-2.5 rounded-full bg-fg px-[22px] text-[15px] font-medium text-canvas transition-colors duration-200 hover:bg-accent hover:text-accent-foreground"
-              >
-                {primary.label}
-                <span
-                  aria-hidden="true"
-                  className="transition-transform duration-300 group-hover:translate-y-0.5"
-                >
-                  ↓
-                </span>
-              </a>
-              <ArrowLink href={RESUME_PATH} arrow="↓" download>
-                Download CV
-              </ArrowLink>
-              <ArrowLink href={secondary.href} arrow="→">
-                {secondary.label}
-              </ArrowLink>
-            </div>
-          </Reveal>
-        </div>
+            {hero.nameLines[0]}
+            <br />
+            {hero.nameLines[1]}
+            <span className="text-accent">.</span>
+          </h1>
+        </Reveal>
+
+        <Reveal
+          delay={0.1}
+          className="mt-[clamp(28px,4vw,48px)] grid items-end gap-x-12 gap-y-6 border-b border-border pb-[clamp(40px,6vw,72px)] md:grid-cols-[minmax(0,1fr)_auto]"
+        >
+          <p className="m-0 max-w-[40ch] text-[clamp(1.125rem,1.8vw,1.375rem)] leading-[1.45] text-fg-secondary">
+            {highlight(hero.intro, hero.introHighlights)}
+          </p>
+          <div className="flex flex-wrap gap-2.5">
+            <a
+              href={primary.href}
+              className="inline-flex items-center rounded-full border-[1.5px] border-fg bg-fg px-5 py-[11px] text-[15px] font-semibold whitespace-nowrap text-canvas transition-colors duration-200 hover:border-accent hover:bg-accent hover:text-accent-foreground"
+            >
+              {primary.label}
+            </a>
+            <a
+              href={secondary.href}
+              className="inline-flex items-center rounded-full border-[1.5px] border-fg px-5 py-[11px] text-[15px] font-semibold whitespace-nowrap text-fg transition-colors duration-200 hover:bg-fg hover:text-canvas"
+            >
+              {secondary.label}
+            </a>
+          </div>
+        </Reveal>
       </Container>
     </section>
   );

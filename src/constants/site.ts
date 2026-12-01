@@ -12,5 +12,10 @@ export const RESUME_PATH = "/Nahid_s_Resume.pdf";
 
 export const EMAIL = "robin.nahid123@gmail.com";
 
+export const GITHUB_URL = "https://github.com/AlAminNahid";
+
+export const LINKEDIN_URL =
+  "https://www.linkedin.com/in/al-amin-hossain-nahid-876858193/";
+
 export const GITHUB_REPOS_URL =
   "https://github.com/AlAminNahid?tab=repositories";

@@ -3,47 +3,50 @@ import Section from "@/components/ui/Section";
 import SectionHead from "@/components/ui/SectionHead";
 import { Reveal } from "@/components/ui/Reveal";
 
+function shortDate(date: string) {
+  const [month, year] = date.split(" ");
+  return year ? `${month.slice(0, 3)} ${year}` : date;
+}
+
 export default function Certificates() {
   return (
-    <Section id="certificates" labelledBy="certificates-heading">
+    <Section
+      id="certificates"
+      labelledBy="certificates-heading"
+      className="pt-0"
+    >
       <SectionHead
         id="certificates-heading"
         label="Certificates"
-        title="Certificates and training."
+        title="Training"
       />
 
-      <ul className="grid gap-5 lg:grid-cols-3">
+      <Reveal className="grid gap-4 md:grid-cols-3">
         {certificates.map(
-          ({ title, type, issuer, date, detail, icon: Icon }, i) => (
-            <li key={title} className="flex">
-              <Reveal delay={i * 0.06} className="flex w-full">
-                <div className="flex w-full flex-col gap-3 rounded-md border border-border bg-surface px-[26px] pt-7 pb-[30px] transition duration-300 hover:-translate-y-[3px] hover:border-accent">
-                  <Icon
-                    size={28}
-                    strokeWidth={1.4}
-                    aria-hidden="true"
-                    className="mb-1 text-accent lg:mb-3.5"
-                  />
-                  <span className="label">
-                    {type} · {date}
-                  </span>
-                  <h3 className="text-[1.2rem] leading-tight font-medium tracking-[-0.02em] text-balance">
-                    {title}
-                  </h3>
-                  <p className="mt-auto pt-1 text-[14.5px] text-fg-muted">
-                    {issuer}
-                  </p>
-                  {detail && (
-                    <small className="font-mono text-[11.5px] text-fg-muted">
-                      {detail}
-                    </small>
-                  )}
-                </div>
-              </Reveal>
-            </li>
+          ({ title, type, issuer, date, detail, icon: Icon }) => (
+            <div
+              key={title}
+              className="grid content-start gap-2 rounded-[20px] border border-border bg-panel p-[22px]"
+            >
+              <div className="mb-1.5 grid h-11 w-11 place-items-center rounded-xl bg-accent-soft text-accent">
+                <Icon size={22} strokeWidth={1.7} aria-hidden="true" />
+              </div>
+              <span className="font-mono text-[13px] text-fg-muted">
+                {shortDate(date)} · {type}
+              </span>
+              <h3 className="text-lg leading-tight font-bold tracking-[-0.02em]">
+                {title}
+              </h3>
+              <span className="text-[14.5px] text-fg-muted">{issuer}</span>
+              {detail && (
+                <span className="font-mono text-[12px] text-fg-muted">
+                  {detail}
+                </span>
+              )}
+            </div>
           ),
         )}
-      </ul>
+      </Reveal>
     </Section>
   );
 }

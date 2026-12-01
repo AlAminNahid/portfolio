@@ -20,6 +20,7 @@ export interface Project {
   upcoming?: readonly string[];
   tags: readonly string[];
   links: readonly ExternalLink[];
+  featured?: boolean;
 }
 
 export interface SkillGroup {
@@ -72,6 +73,7 @@ export interface Education {
   school: string;
   period: string;
   grade: string;
+  scale: string;
 }
 
 export interface CtaLink {

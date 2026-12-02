@@ -1,5 +1,7 @@
 import { Fragment } from "react";
+import { FaGithub, FaLinkedinIn } from "react-icons/fa6";
 import { ctaLinks, hero } from "@/constants/hero";
+import { GITHUB_URL, LINKEDIN_URL } from "@/constants/site";
 import Container from "@/components/ui/Container";
 import { Reveal } from "@/components/ui/Reveal";
 
@@ -17,6 +19,11 @@ function highlight(text: string, phrases: readonly string[]) {
     ),
   );
 }
+
+const socials = [
+  { label: "GitHub profile", href: GITHUB_URL, Icon: FaGithub },
+  { label: "LinkedIn profile", href: LINKEDIN_URL, Icon: FaLinkedinIn },
+];
 
 export default function Header() {
   const [primary, secondary] = ctaLinks;
@@ -44,7 +51,6 @@ export default function Header() {
             {hero.nameLines[0]}
             <br />
             {hero.nameLines[1]}
-            <span className="text-accent">.</span>
           </h1>
         </Reveal>
 
@@ -52,9 +58,27 @@ export default function Header() {
           delay={0.1}
           className="mt-[clamp(28px,4vw,48px)] grid items-end gap-x-12 gap-y-6 border-b border-border pb-[clamp(40px,6vw,72px)] md:grid-cols-[minmax(0,1fr)_auto]"
         >
-          <p className="m-0 max-w-[40ch] text-[clamp(1.125rem,1.8vw,1.375rem)] leading-[1.45] text-fg-secondary">
-            {highlight(hero.intro, hero.introHighlights)}
-          </p>
+          <div>
+            <p className="m-0 max-w-[40ch] text-[clamp(1.125rem,1.8vw,1.375rem)] leading-[1.45] text-fg-secondary">
+              {highlight(hero.intro, hero.introHighlights)}
+            </p>
+            <ul className="mt-6 flex gap-2.5">
+              {socials.map(({ label, href, Icon }) => (
+                <li key={label}>
+                  <a
+                    href={href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={label}
+                    title={label}
+                    className="grid h-11 w-11 place-items-center rounded-full border-[1.5px] border-border text-fg transition duration-200 hover:-translate-y-0.5 hover:border-accent hover:bg-accent hover:text-accent-foreground"
+                  >
+                    <Icon size={19} aria-hidden="true" />
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
           <div className="flex flex-wrap gap-2.5">
             <a
               href={primary.href}

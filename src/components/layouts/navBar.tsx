@@ -55,9 +55,11 @@ export default function NavBar() {
           <a
             href="#top"
             aria-label={`${SITE_NAME}, back to top`}
-            className="text-[18px] font-extrabold tracking-[-0.04em] whitespace-nowrap text-fg"
+            className="inline-block origin-left rounded-md text-[2.5rem] leading-none whitespace-nowrap text-fg transition-transform duration-200 hover:scale-105"
           >
-            {SITE_NAME}
+            <span aria-hidden="true" className="font-signature">
+              Al Amin
+            </span>
           </a>
 
           <nav

@@ -8,6 +8,7 @@
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
   --font-mono:
     var(--font-geist-mono), ui-monospace, "SF Mono", Menlo, monospace;
+  --font-signature: var(--font-signature-src), "Brush Script MT", cursive;
 }
 
 :root {

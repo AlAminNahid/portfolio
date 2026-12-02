@@ -19,7 +19,7 @@ export default function Section({
     <section
       id={id}
       aria-labelledby={labelledBy}
-      className={cn("scroll-mt-16 py-[clamp(64px,10vw,128px)]", className)}
+      className={cn("py-[clamp(64px,10vw,128px)]", className)}
     >
       <Container>{children}</Container>
     </section>

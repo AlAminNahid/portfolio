@@ -82,7 +82,7 @@ export default function Works() {
     <section
       id="projects"
       aria-labelledby="projects-heading"
-      className="scroll-mt-16 bg-band py-[clamp(64px,10vw,128px)] text-band-fg"
+      className="bg-band py-[clamp(64px,10vw,128px)] text-band-fg"
     >
       <Container>
         <SectionHead

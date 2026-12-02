@@ -12,7 +12,7 @@ export default function About() {
     <section
       id="about"
       aria-labelledby="about-heading"
-      className="scroll-mt-16 py-[clamp(64px,10vw,128px)]"
+      className="py-[clamp(64px,10vw,128px)]"
     >
       <Container className="grid items-start gap-[clamp(32px,6vw,96px)] lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)]">
         <Reveal>

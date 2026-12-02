@@ -20,7 +20,7 @@ export default function Contact() {
     <section
       id="contact"
       aria-labelledby="contact-heading"
-      className="scroll-mt-16 pb-[clamp(64px,10vw,128px)]"
+      className="pb-[clamp(64px,10vw,128px)]"
     >
       <Container>
         <Reveal className="relative grid gap-[clamp(28px,5vw,64px)] overflow-hidden rounded-[clamp(24px,3vw,36px)] border border-border bg-panel p-[clamp(28px,5vw,64px)] lg:grid-cols-2">

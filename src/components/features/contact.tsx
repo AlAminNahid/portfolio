@@ -34,7 +34,7 @@ export default function Contact() {
               id="contact-heading"
               className="text-[clamp(2.5rem,6vw,5rem)] leading-[1.05] font-extrabold tracking-[-0.05em]"
             >
-              Let&apos;s talk<span className="text-accent">.</span>
+              Let&apos;s talk
             </h2>
             <p className="mt-[18px] mb-6 max-w-[36ch] text-lg text-fg-secondary">
               Have a role, a project or a question? Email is the quickest way to

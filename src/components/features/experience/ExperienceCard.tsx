@@ -44,7 +44,7 @@ export default function ExperienceCard({
           target="_blank"
           rel="noopener noreferrer"
           aria-label={`${entry.company} website`}
-          className="inline-flex gap-1 border-b-[1.5px] border-transparent font-semibold text-accent transition-colors duration-200 hover:border-current"
+          className="inline-flex w-fit gap-1 border-b-[1.5px] border-transparent font-semibold text-accent transition-colors duration-200 hover:border-current"
         >
           {entry.company}
           <span aria-hidden="true">↗</span>

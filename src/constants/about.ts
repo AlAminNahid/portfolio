@@ -5,7 +5,7 @@ export const aboutGreeting = "Hi, I'm Nahid.";
 export const aboutStatement = {
   before: "I care about understanding the problem ",
   emphasis: "before",
-  after: " writing the code, and about code other engineers can read.",
+  after: " writing the code and about code other engineers can read.",
 } as const;
 
 export const aboutParagraphs: readonly string[] = [

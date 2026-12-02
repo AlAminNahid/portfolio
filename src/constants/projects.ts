@@ -112,7 +112,6 @@ export const projects: Project[] = [
   {
     title: "MessMaster",
     category: "Mobile + Backend",
-    role: "Bilimbi Studio",
     summary:
       "An Android app for running a shared mess: the meals each member eats, the bazar and utility costs, notices and the monthly meal rate. A Kotlin app talks to a NestJS and PostgreSQL API.",
     highlights: [

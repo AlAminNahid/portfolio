@@ -1,8 +1,7 @@
 import { type CtaLink } from "@/types";
 
 export const hero = {
-  status: "Software Engineer at Kolpo LTD",
-  location: "Dhaka, Bangladesh",
+  status: "Remote Software Engineer at Kolpo LTD, UK",
   nameLines: ["Al Amin", "Hossain Nahid"],
   intro:
     "I build full-stack products and AI features: agentic chat, tool calling and knowledge retrieval.",

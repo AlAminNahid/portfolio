@@ -5,6 +5,7 @@ export const experiences: ExperienceEntry[] = [
     company: "Kolpo LTD",
     role: "Software Engineer",
     period: "Oct 2026 – Present",
+    location: "United Kingdom · Remote",
     current: true,
     summary:
       "I work as part of the engineering team on the company's enterprise AI application. My work covers the frontend, backend services, the agent behind the chat, knowledge retrieval and deployment.",
@@ -47,6 +48,7 @@ export const experiences: ExperienceEntry[] = [
     company: "AuraDev LTD",
     role: "Software Engineering Intern",
     period: "Jun 2026 – Sep 2026",
+    location: "United Kingdom · Remote",
     summary:
       "My first engineering role. I contributed to the Next.js frontend and FastAPI backend of AuraScout, an AI-powered grant management platform.",
     tags: [

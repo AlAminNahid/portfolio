@@ -1,6 +1,6 @@
 "use client";
 
-import { ChevronDown } from "lucide-react";
+import { ChevronDown, MapPin } from "lucide-react";
 import { type ExperienceEntry } from "@/types";
 import { cn } from "@/lib/utils";
 
@@ -49,6 +49,10 @@ export default function ExperienceCard({
           {entry.company}
           <span aria-hidden="true">↗</span>
         </a>
+        <p className="mt-1.5 flex items-center gap-1.5 text-sm text-fg-muted">
+          <MapPin size={14} strokeWidth={1.8} aria-hidden="true" />
+          {entry.location}
+        </p>
 
         <p className="mt-3.5 text-pretty text-fg-secondary">{entry.summary}</p>
 

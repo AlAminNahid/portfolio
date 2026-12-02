@@ -40,9 +40,7 @@ export default function Header() {
               aria-hidden="true"
               className="h-[9px] w-[9px] flex-none -translate-y-px rounded-full bg-success shadow-[0_0_0_4px] shadow-success/20"
             />
-            <span>
-              {hero.status} · {hero.location}
-            </span>
+            <span className="text-balance">{hero.status}</span>
           </p>
           <h1
             id="hero-heading"

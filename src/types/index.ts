@@ -37,6 +37,7 @@ export interface ExperienceEntry {
   company: string;
   role: string;
   period: string;
+  location: string;
   current?: boolean;
   summary: string;
   tags: readonly string[];

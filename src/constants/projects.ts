@@ -2,6 +2,29 @@ import { type Project } from "@/types";
 
 export const projects: Project[] = [
   {
+    title: "Trailnotes",
+    category: "Frontend",
+    summary:
+      "A free study site for developers who don't know what to learn next. Pick a subject, follow the roadmap from the first topic to the last, and read short, simple notes along the way.",
+    highlights: [
+      "7 roadmaps, from programming basics and DSA to system design, databases and AI engineering",
+      "More than 350 notes in plain language with examples, each linked to the next one",
+      "Search across topics and practice problems from any page with Cmd or Ctrl + K",
+    ],
+    tags: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "Markdown",
+    ],
+    links: [
+      { label: "Live site", href: "https://trailnotes-roadmap.vercel.app/" },
+      { label: "GitHub", href: "https://github.com/AlAminNahid/Trailnotes" },
+    ],
+  },
+  {
     title: "Relgari",
     category: "Full-stack",
     summary:

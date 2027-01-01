@@ -18,14 +18,13 @@ export const skillGroups: SkillGroup[] = [
     skills: [
       "FastAPI",
       "NestJS",
-      "Pydantic",
+      "ASP.NET Core",
       "SQLAlchemy",
+      "Alembic",
       "Prisma",
       "TypeORM",
-      "Alembic",
       "Clerk",
       "JWT",
-      "ASP.NET Core",
     ],
   },
   {

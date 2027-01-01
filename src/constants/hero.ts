@@ -4,8 +4,8 @@ export const hero = {
   status: "Remote Software Engineer at Kolpo LTD, UK",
   nameLines: ["Al Amin", "Hossain Nahid"],
   intro:
-    "I build full-stack products and AI features: agentic chat, tool calling and knowledge retrieval.",
-  introHighlights: ["full-stack products", "AI features"],
+    "I build full-stack SaaS and B2B products with AI agents and RAG built in.",
+  introHighlights: ["full-stack SaaS and B2B products", "AI agents", "RAG"],
 } as const;
 
 export const ctaLinks: CtaLink[] = [

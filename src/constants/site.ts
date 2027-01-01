@@ -17,5 +17,7 @@ export const GITHUB_URL = "https://github.com/AlAminNahid";
 export const LINKEDIN_URL =
   "https://www.linkedin.com/in/al-amin-hossain-nahid-876858193/";
 
+export const LEETCODE_URL = "https://leetcode.com/u/al_aminnahid11/";
+
 export const GITHUB_REPOS_URL =
   "https://github.com/AlAminNahid?tab=repositories";

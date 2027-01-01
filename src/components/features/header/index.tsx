@@ -1,7 +1,8 @@
 import { Fragment } from "react";
 import { FaGithub, FaLinkedinIn } from "react-icons/fa6";
+import { SiLeetcode } from "react-icons/si";
 import { ctaLinks, hero } from "@/constants/hero";
-import { GITHUB_URL, LINKEDIN_URL } from "@/constants/site";
+import { GITHUB_URL, LEETCODE_URL, LINKEDIN_URL } from "@/constants/site";
 import Container from "@/components/ui/Container";
 import { Reveal } from "@/components/ui/Reveal";
 
@@ -23,6 +24,7 @@ function highlight(text: string, phrases: readonly string[]) {
 const socials = [
   { label: "GitHub profile", href: GITHUB_URL, Icon: FaGithub },
   { label: "LinkedIn profile", href: LINKEDIN_URL, Icon: FaLinkedinIn },
+  { label: "LeetCode profile", href: LEETCODE_URL, Icon: SiLeetcode },
 ];
 
 export default function Header() {
@@ -57,7 +59,7 @@ export default function Header() {
           className="mt-[clamp(28px,4vw,48px)] grid items-end gap-x-12 gap-y-6 border-b border-border pb-[clamp(40px,6vw,72px)] md:grid-cols-[minmax(0,1fr)_auto]"
         >
           <div>
-            <p className="m-0 max-w-[40ch] text-[clamp(1.125rem,1.8vw,1.375rem)] leading-[1.45] text-fg-secondary">
+            <p className="m-0 max-w-[40ch] text-balance text-[clamp(1.125rem,1.8vw,1.375rem)] leading-[1.45] text-fg-secondary">
               {highlight(hero.intro, hero.introHighlights)}
             </p>
             <ul className="mt-6 flex gap-2.5">

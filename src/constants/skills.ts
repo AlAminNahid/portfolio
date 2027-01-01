@@ -4,17 +4,13 @@ export const skillGroups: SkillGroup[] = [
   {
     label: "AI engineering",
     skills: [
-      "Pydantic AI",
-      "Tool calling",
-      "Knowledge retrieval",
+      "AI agents",
       "RAG",
-      "Agent orchestration",
-      "Agentic workflows",
-      "LLM integration",
-      "Structured extraction",
-      "SSE streaming",
-      "Multimodal AI",
-      "Sandboxed execution",
+      "Tool calling",
+      "Structured output",
+      "Pydantic AI",
+      "OpenRouter",
+      "Sandboxes",
     ],
   },
   {

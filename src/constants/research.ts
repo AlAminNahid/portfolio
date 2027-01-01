@@ -13,13 +13,13 @@ export const researchPapers: ResearchPaper[] = [
       "Salman Zzoha",
     ],
     abstract:
-      "A MobileNetV3-based deep learning approach to classifying waste images from the BDWaste dataset, aimed at smarter and more sustainable urban waste-management workflows.",
+      "Bangladesh produced about 33,000 tonnes of waste a day in 2021, and very little of it is sorted at the source. We trained a lightweight MobileNetV3 model to recognise 20 types of waste from photos, using 2,626 images from the BDWaste dataset. It reached 91.62% validation accuracy and 88.50% balanced accuracy. The model could be built into smart bins that sort waste automatically.",
     status: "Published",
     statusNote: "IEEE Xplore · 2026",
     conference: "PECCII 2026",
     conferenceFullName:
       "Intl. Conference on Power, Electronics, Communications, Computing and Intelligent Infrastructure",
-    location: "Jhenaidah, Bangladesh",
+    location: "Pabna, Bangladesh",
     tags: [
       "MobileNetV3",
       "BDWaste dataset",

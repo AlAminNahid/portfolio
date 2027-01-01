@@ -42,32 +42,31 @@ export const skillGroups: SkillGroup[] = [
   {
     label: "Languages",
     skills: [
+      "C/C++",
       "TypeScript",
       "Python",
       "JavaScript",
       "Kotlin",
-      "Java",
-      "C/C++",
       "C#",
+      "Java",
       "PHP",
     ],
   },
   {
     label: "Databases and storage",
-    skills: ["PostgreSQL", "Cloudflare R2", "MySQL", "MongoDB", "Firebase"],
+    skills: ["PostgreSQL", "MySQL", "MongoDB", "Firebase", "Cloudflare R2"],
   },
   {
     label: "Infrastructure and tools",
     skills: [
-      "Google Cloud Run",
       "Docker",
-      "Git",
+      "Google Cloud Run",
       "Vercel",
       "Railway",
       "Render",
+      "Git",
       "Linux",
       "Postman",
-      "Hardhat",
     ],
   },
 ];

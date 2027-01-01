@@ -1,10 +1,18 @@
-import { Award, Lightbulb, Presentation } from "lucide-react";
+import { Award, Lightbulb, Presentation, Trophy } from "lucide-react";
 import { type Certificate } from "@/types";
 
 export const certificates: Certificate[] = [
   {
+    title: "Best Thesis Award in NLP",
+    type: "Award",
+    issuer: "Undergraduate thesis, AIUB",
+    date: "October 2026",
+    href: "",
+    icon: Trophy,
+  },
+  {
     title: "Software Engineering Internship",
-    type: "Completion",
+    type: "Internship",
     issuer: "AuraDev LTD",
     date: "September 2026",
     href: "https://drive.google.com/file/d/1GIc4AEeTDS-p3HnL25o2ek5V9gBHi_2b/view?usp=sharing",
@@ -21,7 +29,7 @@ export const certificates: Certificate[] = [
   },
   {
     title: "PECCII 2026 Paper Presentation",
-    type: "Presentation",
+    type: "Conference",
     issuer: "PECCII 2026, Pabna University of Science and Technology",
     date: "June 2026",
     href: "",

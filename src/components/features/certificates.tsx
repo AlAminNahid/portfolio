@@ -18,10 +18,10 @@ export default function Certificates() {
       <SectionHead
         id="certificates-heading"
         label="Certificates"
-        title="Training"
+        title="Awards and certificates"
       />
 
-      <Reveal className="grid gap-4 md:grid-cols-3">
+      <Reveal className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {certificates.map(
           ({ title, type, issuer, date, detail, icon: Icon }) => (
             <div

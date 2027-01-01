@@ -30,13 +30,13 @@ export const skillGroups: SkillGroup[] = [
   {
     label: "Frontend",
     skills: [
-      "React",
       "Next.js",
+      "React",
+      "React Native",
       "Tailwind CSS",
       "shadcn/ui",
       "Zustand",
       "Redux",
-      "React Native",
     ],
   },
   {

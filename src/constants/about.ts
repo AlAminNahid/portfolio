@@ -11,8 +11,8 @@ export const aboutStatement = {
 } as const;
 
 export const aboutParagraphs: readonly string[] = [
-  "I'm a software engineer at the start of my career, working on full-stack and AI-powered applications. I graduated in Computer Science & Engineering from AIUB, started as an intern in June 2026 and now work full-time as a Software Engineer.",
-  "I'm still learning a lot, especially backend architecture and how to make AI features reliable. Alongside product work, I've co-authored two research papers.",
+  "I'm a software engineer at the start of my career, working on full-stack SaaS and B2B products, plus AI agents and RAG systems. I graduated in Computer Science & Engineering from AIUB, started as an intern in June 2026 and now work full-time as a Software Engineer.",
+  "I'm still learning a lot, especially system design, backend architecture and AI engineering. Alongside product work, I've co-authored two research papers.",
 ];
 
 export const education: Education = {

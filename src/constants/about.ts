@@ -3,9 +3,11 @@ import { type Education } from "@/types";
 export const aboutGreeting = "Hi, I'm Nahid.";
 
 export const aboutStatement = {
-  before: "I care about understanding the problem ",
+  before:
+    "I start by understanding what the user needs, then design how it should work ",
   emphasis: "before",
-  after: " writing the code and about code other engineers can read.",
+  after:
+    " I write any code. I structure that code so the next engineer can read it and build on it.",
 } as const;
 
 export const aboutParagraphs: readonly string[] = [

@@ -23,7 +23,7 @@ export default function About() {
           >
             {aboutGreeting}
           </h2>
-          <p className="mt-[18px] text-[clamp(1.75rem,3.4vw,2.75rem)] leading-[1.15] font-bold tracking-[-0.035em] text-balance">
+          <p className="mt-[18px] text-[clamp(1.375rem,2.3vw,1.875rem)] leading-[1.3] font-semibold tracking-[-0.025em] text-pretty">
             {aboutStatement.before}
             <em className="text-accent not-italic">
               {aboutStatement.emphasis}
